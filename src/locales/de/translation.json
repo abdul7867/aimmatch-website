@@ -1,0 +1,264 @@
+{
+  "nav": {
+    "about": "Über uns",
+    "products": "Produkte",
+    "services": "Dienstleistungen",
+    "howItWorks": "So funktioniert's",
+    "features": "Funktionen",
+    "contact": "Kontakt",
+    "getStarted": "Loslegen"
+  },
+  "hero": {
+    "tagline": "Verwirkliche deine Vision",
+    "headline": "Zwei Plattformen. Unendliche Möglichkeiten.",
+    "subheadline": "Transformiere dein Hiring mit {{vap}} — der virtuellen Bewertungsplattform. Triff fundierte Geschäftsentscheidungen mit {{ecap}} — der ökonomischen und konzeptionellen Analyseplattform.",
+    "vap": "VAP",
+    "ecap": "ECAP",
+    "exploreProducts": "Unsere Produkte entdecken",
+    "learnMore": "Mehr erfahren",
+    "stat1Value": "2",
+    "stat1Label": "Flaggschiff-Produkte",
+    "stat2Value": "KI",
+    "stat2Label": "KI-gestützte Plattform",
+    "stat3Value": "24/7",
+    "stat3Label": "Cloud-Zugriff"
+  },
+  "about": {
+    "sectionLabel": "Über XLByte",
+    "headline": "Die Zukunft der <gold>{{highlight}}</gold> gestalten",
+    "highlight": "Entscheidungsfindung",
+    "description": "XLByte entwickelt intelligente Plattformen, die Organisationen helfen, smarter zu rekrutieren und investitionssicher zu entscheiden — alles angetrieben von KI und für Skalierung gebaut.",
+    "mission": {
+      "label": "Unsere Mission",
+      "title": "Wie Organisationen kritische Entscheidungen treffen transformieren",
+      "text": "Wir stärken Unternehmen mit KI-gestützten Bewertungs- und Analysetools, die Verzerrungen reduzieren, Effizienz steigern und messbare Ergebnisse liefern — vom richtigen Mitarbeiter bis zum richtigen Investment."
+    },
+    "vision": {
+      "label": "Unsere Vision",
+      "title": "Eine Welt, in der jede Entscheidung datengestützt ist",
+      "text": "Wir stellen uns eine Zukunft vor, in der Technologie Unsicherheit in der Personalbeschaffung und Geschäftsfeasibility beseitigt — und jeder Organisation, unabhängig von ihrer Größe, Zugang zu Enterprise-Intelligence gewährt."
+    },
+    "values": {
+      "innovation": {
+        "title": "Innovation",
+        "description": "Wir überschreiten Grenzen mit modernsten KI/ML-Lösungen, die transformieren, wie Organisationen arbeiten."
+      },
+      "excellence": {
+        "title": "Exzellenz",
+        "description": "Jedes Produkt, das wir bauen, erfüllt höchste Standards an Qualität, Zuverlässigkeit und Leistung."
+      },
+      "impact": {
+        "title": "Wirkung",
+        "description": "Wir messen Erfolg an den greifbaren Ergebnissen, die unsere Plattformen für Unternehmen und Kandidaten liefern."
+      }
+    }
+  },
+  "products": {
+    "sectionLabel": "Unsere Produkte",
+    "headline": "Plattformen für <gold>{{highlight}}</gold>",
+    "highlight": "Präzision",
+    "description": "Zwei leistungsstarke Lösungen, die transformieren, wie Organisationen Talente bewerten und Geschäftsfeasibility evaluieren.",
+    "vap": {
+      "heading": "VAP — Virtual Assessment <gold>{{title}}</gold>",
+      "title": "Plattform",
+      "subtitleLead": "VAP",
+      "highlight": "Rekrutierung neu definiert",
+      "description": "Eine cloudbasierte KI-gestützte Kandidaten-Screening-Plattform, die den gesamten Einstellungsprozess optimiert. Von vorläufigen Assessments bis zur Endauswahl — VAP stellt sicher, dass jede Entscheidung auf umfassenden Daten basiert.",
+      "features": [
+        "Vorläufige & Verhaltensbasierte Assessments",
+        "Bewertung technischer/nicht-technischer Kompetenzen",
+        "KI/ML-Profil-Scoring & Matching",
+        "Erweiterte Filterung & E-Mail-Benachrichtigungen",
+        "Ein-Klick-Berichtsgenerierung",
+        "CSV-Import/Export",
+        "Integritätsbewertungs-Mechanismus"
+      ],
+      "stats": {
+        "companies": "Unternehmen",
+        "assessments": "Assessments",
+        "accuracy": "Genauigkeit"
+      }
+    },
+    "ecap": {
+      "heading": "ECAP — Ökonomische & konzeptionelle Analyse <gold>{{title}}</gold>",
+      "title": "Plattform",
+      "subtitleLead": "ECAP",
+      "highlight": "Geschäftsfeasibility klar gemacht",
+      "description": "Eine SaaS-Lösung für rigorose Geschäftsfeasibility-Analysen. Rohdaten in umsetzbare Erkenntnisse transformieren — mit automatisierter Finanzmodellierung und umfassender Berichterstattung.",
+      "features": [
+        "Intuitive Dateneingabe-Schnittstelle",
+        "Automatisierte Finanzanalyse",
+        "G&V- & Cashflow-Berichte",
+        "IRR-, ROI- & Sensitivitätsanalyse",
+        "Break-Even-Analyse",
+        "Kollaborative Berichterstattung",
+        "Vergleichende Analyse mehrerer KPIs"
+      ],
+      "stats": {
+        "projects": "Analysierte Projekte",
+        "reportTypes": "Berichtstypen",
+        "timeSaved": "Gesparte Zeit"
+      }
+    }
+  },
+  "services": {
+    "sectionLabel": "Was wir bauen",
+    "headline": "Software <gold>{{highlight}}</gold>",
+    "highlight": "Dienstleistungen",
+    "description": "Neben unseren Flaggschiff-Plattformen bietet AIMatch umfassende Softwaredienstleistungen, um Ihr Unternehmen wachsen zu lassen — von Migration und Entwicklung bis Data Engineering.",
+    "items": {
+      "migrations": {
+        "name": "Migrationen",
+        "tagline": "Modernisieren ohne Unterbrechung",
+        "description": "Nehmen Sie die Zukunft selbstbewusst in Angriff. Wir modernisieren Legacy-Systeme in neueste Tech-Stacks und stellen sicher, dass Ihre Reise effizient und effektiv ist. Von Cloud-Strategie bis nahtloser Migration und laufendem Support — wir bieten alles aus einer Hand.",
+        "highlights": [
+          "Cloud-Strategie & Infrastruktur-Setup",
+          "Legacy-System-Modernisierung",
+          "Migration ohne Ausfallzeit-Planung"
+        ]
+      },
+      "appDev": {
+        "name": "App-Entwicklung",
+        "tagline": "Massgeschneiderte Lösungen, für Leistung gebaut",
+        "description": "Wir entwickeln nicht nur Software — wir craften Lösungen. Unsere erfahrenen Entwickler arbeiten eng mit Ihnen zusammen, um Ihre einzigartigen Anforderungen zu verstehen und massgeschneiderte Software zu liefern, die perfekt zu Ihren Geschäftszielen passt.",
+        "highlights": [
+          "ASP.NET Core & ASP.NET MVC",
+          "Individuelle Softwareentwicklung",
+          "End-to-End-Produktlieferung"
+        ]
+      },
+      "dataEngineering": {
+        "name": "Data Engineering",
+        "tagline": "Daten in Entscheidungen verwandeln",
+        "description": "Über 10 Jahre kombinierte Erfahrung in der Entwicklung und Bereitstellung von Datenanalyseprojekten in verschiedenen Branchen. Wir sind spezialisiert auf das Design robuster Datenpipelines, Workflow-Optimierung und den Einsatz modernster Technologien.",
+        "highlights": [
+          "Datenpipeline-Architektur",
+          "Workflow-Optimierung",
+          "Branchenübergreifende Analyse-Lösungen"
+        ]
+      }
+    }
+  },
+  "howItWorks": {
+    "sectionLabel": "Prozess",
+    "headline": "So <gold>{{highlight}}</gold>",
+    "highlight": "funktioniert's",
+    "description": "Streamlined Workflows für Geschwindigkeit, Genauigkeit und Vertrauen — von Setup bis Ergebnis in Minuten.",
+    "vap": {
+      "title": "Smarter einstellen",
+      "subtitle": "Von Konfiguration bis Einstellung in 4 Schritten",
+      "steps": [
+        { "number": "01", "title": "Assessment konfigurieren", "description": "Definieren Sie Ihre Einstellungskriterien — erforderliche Fähigkeiten, gewünschte Fähigkeiten, Erfahrungsbereich, Gehaltsspanne und mehr. Richten Sie individuelle Fragen ein oder wählen Sie aus fertigen Vorlagen." },
+        { "number": "02", "title": "An Kandidaten teilen", "description": "Senden Sie Assessment-Links an KI-vorgefilterte qualifizierte Kandidaten per E-Mail oder integrieren Sie sie in Ihr Karriereportal. Kandidaten absolvieren Assessments nach eigenem Zeitplan." },
+        { "number": "03", "title": "KI bewertet & scort", "description": "Unsere KI-Engine wertet Antworten und technische Lösungen in Echtzeit aus. Verdächtige Aktivitäten werden automatisch zur Überprüfung markiert." },
+        { "number": "04", "title": "Überprüfen & einstellen", "description": "Zugang zu detaillierten Kandidatenberichten mit Scores, Rankings und Kandidaten-Einblicken. Treffen Sie in Minuten fundierte Einstellungsentscheidungen." }
+      ]
+    },
+    "ecap": {
+      "title": "Investieren mit Vertrauen",
+      "subtitle": "Von Daten zur Entscheidung in 4 Schritten",
+      "steps": [
+        { "number": "01", "title": "Projektdaten eingeben", "description": "Geben Sie Projektparameter ein — Rohstoffkosten, Ressourcenanforderungen, prognostizierte Absatzmengen und Betriebsausgaben durch unsere geführte Oberfläche." },
+        { "number": "02", "title": "Automatisierte Analyse", "description": "Intelligente Vorlagen verarbeiten alle Eingaben automatisch — und generieren sofort prognostizierte Anlagenkosten, Betriebskapitalbedarf, wirtschaftliche Zusammenfassung und Umsatzprognosen." },
+        { "number": "03", "title": "Berichte generieren", "description": "Umfassende Berichte sofort verfügbar — G&V, IRR-Berechnungen, ROI-Analyse, kumulierte Gewinnberichte, Sensitivitätsstudien und mehrjährige Break-Even-Projektionen." },
+        { "number": "04", "title": "Kollaborieren & exportieren", "description": "Teilen Sie Ergebnisse mit Stakeholdern über sicheren Cloud-Zugang oder exportieren Sie professionelle Berichte für Investoren, Vorstände und Behörden." }
+      ]
+    }
+  },
+  "features": {
+    "sectionLabel": "Funktionen",
+    "headline": "Gebaut für <gold>{{highlight}}</gold>",
+    "highlight": "Leistung",
+    "description": "Enterprise-fähige Funktionen, designed to scale mit Ihrer Organisation — vom Startup bis zum Enterprise.",
+    "vapTitle": "VAP — <gold>{{highlight}}</gold>",
+    "vapHighlight": "Virtual Assessment Platform",
+    "ecapTitle": "ECAP — <gold>{{highlight}}</gold>",
+    "ecapHighlight": "Economical & Conceptual Analysis Platform",
+    "vap": [
+      { "title": "Vorläufige Bewertung", "description": "Die KI ermittelt schnell, welche Kandidatenprofile am besten zu Ihren Unternehmensanforderungen passen. Anschließend sichert sie das Pre-Hire-Assessment mit Multiple-Choice- und videobasierten Fragen ab." },
+      { "title": "Verhaltensanalyse", "description": "KI-gestützte Video-Grafik-Bewertung evaluiert Kandidaten nach deren Bequemlichkeit — keine Terminplanung nötig. Generiert automatisch umfassende Berichte." },
+      { "title": "Technische Evaluation", "description": "Automatische Kalibrierung technischer Kompetenzen über mehrere Fähigkeiten hinweg. Einstellungsverantwortliche erhalten Echtzeit-Ergebnisse und automatisierte Berichte auf Knopfdruck." },
+      { "title": "KI/ML-Profilabgleich", "description": "Die einzigartige KI-Engine der Plattform liefert passende Profile an Recruiter — reduziert Time-to-Hire um bis zu 80%." },
+      { "title": "Erweiterte Filter", "description": "Finden Sie beste Kandidaten gefiltert nach Standort, Fähigkeiten, Vergütungsstruktur und Berufserfahrung — alles aus einem automatisierten Screening-Prozess." },
+      { "title": "Integritätssystem", "description": "Die Bewertungsplattform markiert verdächtige Aktivitäten sofort. Arbeitgeber können Kandidaten blockieren, um die organisatorische Integrität zu wahren." }
+    ],
+    "ecap": [
+      { "title": "Automatisierte Finanzmodellierung", "description": "Generiert sofort prognostizierte Anlagenkosten, Rohstoffausgaben, Umsatzprojektionen, erforderliches Betriebskapital und wirtschaftliche Zusammenfassung — ganz ohne manuelle Berechnungen." },
+      { "title": "Professionelle Berichtssuite", "description": "Jahresweise G&V-Rechnungen, Bilanzen, Cashflow-Statements, IRR, Ratio-Analyse, kumulierte Gewinnberichte und ROI-Berichte — auf Knopfdruck generiert." },
+      { "title": "Sensitivitätsanalyse", "description": "Echtzeit-Sensitivitäts- und Break-Even-Analyse über erforderliche Projektjahre liefert klare Go/No-Go-Empfehlungen mit evidenzbasiertem Vertrauen." },
+      { "title": "Cloud-Kollaboration", "description": "Mehrere Stakeholder arbeiten nahtlos auf einer geteilten Plattform zusammen. Sichere Cloud-Speicherung gewährleistet Zugriff von überall, jederzeit." },
+      { "title": "Export-Optionen", "description": "Flexible Export-Optionen für Investoren, Vorstände oder Aufsichtsbehörden — präsentationsreife professionelle Formate." },
+      { "title": "Geführte Workflows", "description": "Automatisierte Frameworks reduzieren manuellen Aufwand und beschleunigen die Durchlaufzeit. Schritt-für-Schritt-Anleitung sichert Konsistenz über alle Feasibility-Studien hinweg." }
+    ]
+  },
+  "testimonials": {
+    "sectionLabel": "Testimonials",
+    "headline": "Vertraut von <gold>{{highlight}}</gold>",
+    "highlight": "Branchenführern"
+  },
+  "contact": {
+    "sectionLabel": "Kontakt aufnehmen",
+    "headline": "Verwirkliche deine Vision — <gold>{{highlight}}</gold>",
+    "highlight": "Loslegen",
+    "description": "Bereit, dein Hiring oder deine Feasibility-Analyse zu transformieren? Lass uns darüber sprechen, wie AIMatch deine Organisation stärken kann.",
+    "form": {
+      "nameLabel": "Vollständiger Name",
+      "namePlaceholder": "Max Mustermann",
+      "emailLabel": "E-Mail-Adresse",
+      "emailPlaceholder": "max@firma.de",
+      "phoneLabel": "Telefonnummer",
+      "phoneOptional": "(optional)",
+      "phonePlaceholder": "+49 123 456789",
+      "messageLabel": "Ihre Nachricht",
+      "messagePlaceholder": "Erzählen Sie uns von Ihren Anforderungen — Teamgröße, Anwendungsfall, Zeitplan...",
+      "submit": "Nachricht senden",
+      "submitting": "Wird gesendet…",
+      "whatsapp": "WhatsApp",
+      "email": "E-Mail",
+      "successTitle": "Nachricht gesendet!",
+      "successText": "Wir melden uns innerhalb von 24 Stunden bei Ihnen. Vielen Dank für Ihre Kontaktaufnahme.",
+      "errorSheetsNotConfigured": "Google Sheet ist noch nicht konfiguriert."
+    },
+    "errors": {
+      "nameRequired": "Name ist erforderlich",
+      "emailRequired": "E-Mail ist erforderlich",
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail ein",
+      "messageRequired": "Nachricht ist erforderlich"
+    },
+    "info": {
+      "email": "E-Mail",
+      "phone": "Telefon"
+    }
+  },
+  "footer": {
+    "tagline": "Intelligente Plattformen, die transformieren, wie Organisationen Talente einstellen und Geschäftsfeasibility bewerten — angetrieben von KI, gebaut für Skalierung.",
+    "copyright": "© {{year}} AIMatch Technologies. Alle Rechte vorbehalten.",
+    "motto": "Verwirkliche deine Vision",
+    "products": "Produkte",
+    "company": "Unternehmen",
+    "resources": "Ressourcen",
+    "legal": "Rechtliches",
+    "vapLink": "VAP — vap.xlbyte.com",
+    "ecapLink": "ECAP — chemtech.xlbyte.com",
+    "aboutXlbyte": "Über XLByte",
+    "careers": "Karriere",
+    "pressMedia": "Presse & Medien",
+    "documentation": "Dokumentation",
+    "caseStudies": "Fallstudien",
+    "support": "Support",
+    "privacyPolicy": "Datenschutzrichtlinie",
+    "termsOfService": "Nutzungsbedingungen",
+    "cookiePolicy": "Cookie-Richtlinie"
+  },
+  "themeSwitcher": {
+    "dark": "Dunkel",
+    "light": "Hell",
+    "system": "System"
+  },
+  "languageSwitcher": {
+    "en": "EN",
+    "de": "DE",
+    "hi": "हिं",
+    "ar": "عربي"
+  }
+}

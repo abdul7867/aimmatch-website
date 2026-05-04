@@ -1,0 +1,264 @@
+{
+  "nav": {
+    "about": "About",
+    "products": "Products",
+    "services": "Services",
+    "howItWorks": "How It Works",
+    "features": "Features",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "tagline": "Excel Your Vision",
+    "headline": "Two Platforms. Infinite Possibilities.",
+    "subheadline": "Transform your hiring with {{vap}} — the Virtual Assessment Platform. Make confident business decisions with {{ecap}} — the Economical & Conceptual Analysis Platform.",
+    "vap": "VAP",
+    "ecap": "ECAP",
+    "exploreProducts": "Explore Our Products",
+    "learnMore": "Learn More",
+    "stat1Value": "2",
+    "stat1Label": "Flagship Products",
+    "stat2Value": "AI",
+    "stat2Label": "Powered Platform",
+    "stat3Value": "24/7",
+    "stat3Label": "Cloud Access"
+  },
+  "about": {
+    "sectionLabel": "About AIMatch",
+    "headline": "Powering the Future of <gold>{{highlight}}</gold>",
+    "highlight": "Decision Making",
+    "description": "AIMatch builds intelligent platforms that help organizations hire smarter and invest with confidence — all powered by AI and built for scale.",
+    "mission": {
+      "label": "Our Mission",
+      "title": "Transforming How Organizations Make Critical Decisions",
+      "text": "We empower businesses with AI-driven assessment and analysis tools that reduce bias, increase efficiency, and deliver measurable outcomes — from hiring the right talent to making the right investment calls."
+    },
+    "vision": {
+      "label": "Our Vision",
+      "title": "A World Where Every Decision is Data-Driven",
+      "text": "We envision a future where technology eliminates uncertainty in talent acquisition and business feasibility — giving every organization, regardless of size, access to enterprise-grade intelligence."
+    },
+    "values": {
+      "innovation": {
+        "title": "Innovation",
+        "description": "We push boundaries with cutting-edge AI/ML solutions that transform how organizations operate."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Every product we build meets the highest standards of quality, reliability, and performance."
+      },
+      "impact": {
+        "title": "Impact",
+        "description": "We measure success by the tangible outcomes our platforms deliver for businesses and candidates alike."
+      }
+    }
+  },
+  "products": {
+    "sectionLabel": "Our Products",
+    "headline": "Platforms Built for <gold>{{highlight}}</gold>",
+    "highlight": "Precision",
+    "description": "Two powerful solutions designed to transform how organizations assess talent and evaluate business viability.",
+    "vap": {
+      "heading": "VAP — Virtual Assessment <gold>{{title}}</gold>",
+      "title": "Platform",
+      "subtitleLead": "VAP",
+      "highlight": "Recruitment Redefined",
+      "description": "A cloud-based candidate screening platform powered by AI that streamlines the entire hiring process. From preliminary assessments to final selection, VAP ensures every decision is backed by comprehensive data.",
+      "features": [
+        "Preliminary & Behavioral Assessments",
+        "Tech/non-Tech Skill Evaluation",
+        "AI/ML Profile Scoring & Matching",
+        "Advanced Filtering & Email Alerts",
+        "One-Click Report Generation",
+        "CSV Import/Export",
+        "Integrity Evaluation Mechanism"
+      ],
+      "stats": {
+        "companies": "Companies",
+        "assessments": "Assessments",
+        "accuracy": "Accuracy"
+      }
+    },
+    "ecap": {
+      "heading": "ECAP — Economical & Conceptual Analysis <gold>{{title}}</gold>",
+      "title": "Platform",
+      "subtitleLead": "ECAP",
+      "highlight": "Business Feasibility Made Clear",
+      "description": "A SaaS solution for rigorous business feasibility analysis. Transform raw data into actionable insights with automated financial modeling and comprehensive reporting.",
+      "features": [
+        "Intuitive Data Input Interface",
+        "Automated Financial Analysis",
+        "P&L & Cash Flow Reports",
+        "IRR, ROI & Sensitivity Analysis",
+        "Break-Even Analysis",
+        "Collaborative Reporting",
+        "Multi-KPIs Comparative Analysis"
+      ],
+      "stats": {
+        "projects": "Projects Analyzed",
+        "reportTypes": "Report Types",
+        "timeSaved": "Time Saved"
+      }
+    }
+  },
+  "services": {
+    "sectionLabel": "What We Build",
+    "headline": "Software <gold>{{highlight}}</gold>",
+    "highlight": "Services",
+    "description": "Beyond our flagship platforms, AIMatch offers end-to-end software services to help your business grow — from migration and development to data engineering.",
+    "items": {
+      "migrations": {
+        "name": "Migrations",
+        "tagline": "Modernize Without Disruption",
+        "description": "Embrace the future with confidence. We modernize legacy systems into the latest tech stacks, ensuring your journey is both efficient and effective. From cloud strategy formulation to seamless migration and ongoing support, we provide end-to-end services tailored to your needs.",
+        "highlights": [
+          "Cloud strategy & infrastructure setup",
+          "Legacy system modernization",
+          "Zero-downtime migration planning"
+        ]
+      },
+      "appDev": {
+        "name": "App Dev",
+        "tagline": "Crafted Solutions, Built to Perform",
+        "description": "We don't just develop software — we craft solutions. Our experienced developers collaborate closely to understand your unique requirements, delivering tailor-made software that perfectly fits your business objectives. User experience is at the heart of everything we build.",
+        "highlights": [
+          "ASP.NET Core & ASP.NET MVC",
+          "Custom software development",
+          "End-to-end product delivery"
+        ]
+      },
+      "dataEngineering": {
+        "name": "Data Engineering",
+        "tagline": "Turning Data Into Decisions",
+        "description": "Over 10 years of combined experience in developing and deploying data analytics projects across industries. We specialize in designing robust data pipelines, optimizing workflows, and leveraging state-of-the-art technologies to drive actionable insights and strategic decision-making.",
+        "highlights": [
+          "Data pipeline architecture",
+          "Workflow optimization",
+          "Cross-industry analytics solutions"
+        ]
+      }
+    }
+  },
+  "howItWorks": {
+    "sectionLabel": "Process",
+    "headline": "How It <gold>{{highlight}}</gold>",
+    "highlight": "Works",
+    "description": "Streamlined workflows designed for speed, accuracy, and confidence — from setup to results in minutes.",
+    "vap": {
+      "title": "Hire Smarter",
+      "subtitle": "From configuration to hire in 4 steps",
+      "steps": [
+        { "number": "01", "title": "Configure Assessment", "description": "Define your hiring criteria — required skills, preferred skills, experience range, salary range, and more. Set up custom questions or choose from ready-made templates." },
+        { "number": "02", "title": "Share with Candidates", "description": "Send assessment links to AI-qualified candidates via email or integrate with your career portal. Candidates complete assessments at their own convenience." },
+        { "number": "03", "title": "AI Assesses & Scores", "description": "Our AI engine evaluates responses and technical answers in real-time. Suspicious activities are flagged automatically for review." },
+        { "number": "04", "title": "Review & Hire", "description": "Access detailed candidate reports with scores, rankings, and candidate insights. Make confident hiring decisions in minutes, not weeks." }
+      ]
+    },
+    "ecap": {
+      "title": "Invest Confidently",
+      "subtitle": "From data to decision in 4 steps",
+      "steps": [
+        { "number": "01", "title": "Input Project Data", "description": "Enter project parameters — raw material costs, resource requirements, projected sales volumes, and operational expenditures through our guided interface." },
+        { "number": "02", "title": "Automated Analysis", "description": "Intelligent templates process all inputs automatically — generating projected plant costs, working capital requirements, economic summary, and revenue projections instantly." },
+        { "number": "03", "title": "Generate Reports", "description": "Comprehensive reports ready instantly — P&L statements, IRR calculations, ROI analysis, cumulative profit reports, sensitivity studies, and multi-year break-even projections." },
+        { "number": "04", "title": "Collaborate & Export", "description": "Share results with stakeholders via secure cloud access or export professional-grade reports for investors, boards, and regulators." }
+      ]
+    }
+  },
+  "features": {
+    "sectionLabel": "Features",
+    "headline": "Built for <gold>{{highlight}}</gold>",
+    "highlight": "Performance",
+    "description": "Enterprise-grade capabilities designed to scale with your organization — from startup to enterprise.",
+    "vapTitle": "VAP — <gold>{{highlight}}</gold>",
+    "vapHighlight": "Virtual Assessment Platform",
+    "ecapTitle": "ECAP — <gold>{{highlight}}</gold>",
+    "ecapHighlight": "Economical & Conceptual Analysis Platform",
+    "vap": [
+      { "title": "Preliminary Assessment", "description": "AI quickly determines which candidate profiles best match your company requirements. Then it secures pre-hire assessment with multiple-choice and video-based questions." },
+      { "title": "Behavioral Analysis", "description": "AI-powered video graphic assessment evaluates candidates at their convenience — no scheduling hassles. Generates comprehensive reports automatically." },
+      { "title": "Technical Evaluation", "description": "Auto-calibrates technical competencies across multiple skills. Hiring managers receive real-time results and automated technical assessment reports in one click." },
+      { "title": "AI/ML Profile Matching", "description": "Platform's unique AI engine provides matched profiles to recruiters against specific job descriptions — reducing time-to-hire by up to 80%." },
+      { "title": "Advanced Filters", "description": "Find the best candidates filtered by location, skills, compensation structure, and years of experience — all from an automated screening process." },
+      { "title": "Integrity System", "description": "Assessment platform flags suspicious activities immediately. Employers can block candidates to maintain organizational integrity throughout the hiring process." }
+    ],
+    "ecap": [
+      { "title": "Automated Financial Modelling", "description": "Instantly generates projected plant costs, raw material expenditure, revenue projections, required working capital, and economic summary — all without manual calculations." },
+      { "title": "Professional Report Suite", "description": "Year-wise P&L statements, balance sheets, cash flow statements, IRR, ratio analysis, cumulative profit reports, and ROI reports — generated at the click of a button." },
+      { "title": "Sensitivity Analysis", "description": "Real-time sensitivity and break-even analysis over required project years delivers clear go/no-go recommendations with evidence-based confidence." },
+      { "title": "Cloud Collaboration", "description": "Multiple stakeholders contribute seamlessly on a shared platform. Secure cloud storage ensures accessibility from anywhere, anytime." },
+      { "title": "Export Options", "description": "Flexible export options for investors, boards, or regulatory authorities — professional formats ready for presentation and review." },
+      { "title": "Guided Workflows", "description": "Automated frameworks reduce manual effort and accelerate turnaround. Step-by-step guidance ensures consistency across all feasibility studies." }
+    ]
+  },
+  "testimonials": {
+    "sectionLabel": "Testimonials",
+    "headline": "Trusted by <gold>{{highlight}}</gold>",
+    "highlight": "Industry Leaders"
+  },
+  "contact": {
+    "sectionLabel": "Get In Touch",
+    "headline": "Excel Your Vision — <gold>{{highlight}}</gold>",
+    "highlight": "Get Started",
+    "description": "Ready to transform your hiring or feasibility analysis? Let's talk about how AIMatch can power your organization.",
+    "form": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Rajesh Kumar",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "rajesh@company.com",
+      "phoneLabel": "Phone Number",
+      "phoneOptional": "(optional)",
+      "phonePlaceholder": "+91 98765 43210",
+      "messageLabel": "Your Message",
+      "messagePlaceholder": "Tell us about your requirements — team size, use case, timeline...",
+      "submit": "Send Message",
+      "submitting": "Sending…",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "successTitle": "Message Sent!",
+      "successText": "We'll get back to you within 24 hours. Thank you for reaching out.",
+      "errorSheetsNotConfigured": "Google Sheet is not configured yet."
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email",
+      "messageRequired": "Message is required"
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone"
+    }
+  },
+  "footer": {
+    "tagline": "Building intelligent platforms that transform how organizations hire talent and evaluate business feasibility — powered by AI, built for scale.",
+    "copyright": "© {{year}} AIMatch Technologies. All rights reserved.",
+    "motto": "Excel Your Vision",
+    "products": "Products",
+    "company": "Company",
+    "resources": "Resources",
+    "legal": "Legal",
+    "vapLink": "VAP — vap.aimmatch.com",
+    "ecapLink": "ECAP — ecap.aimmatch.com",
+    "aboutXlbyte": "About AIMatch",
+    "careers": "Careers",
+    "pressMedia": "Press & Media",
+    "documentation": "Documentation",
+    "caseStudies": "Case Studies",
+    "support": "Support",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "cookiePolicy": "Cookie Policy"
+  },
+  "themeSwitcher": {
+    "dark": "Dark",
+    "light": "Light",
+    "system": "System"
+  },
+  "languageSwitcher": {
+    "en": "EN",
+    "de": "DE",
+    "hi": "हिं",
+    "ar": "عربي"
+  }
+}

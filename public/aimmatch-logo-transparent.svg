@@ -1,0 +1,39 @@
+<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- AIMatch Letter Mark & Wordmark -->
+  
+  <!-- Background Circle (optional, can be removed for transparency) -->
+  <!-- <circle cx="40" cy="40" r="38" fill="none" /> -->
+  
+  <!-- Letter A - Angular geometric style -->
+  <g id="letterA">
+    <!-- Left stroke -->
+    <path d="M 12 55 L 25 15" stroke="#C8860A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Right stroke -->
+    <path d="M 38 55 L 25 15" stroke="#C8860A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Crossbar -->
+    <line x1="18" y1="40" x2="32" y2="40" stroke="#F0C040" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Letter M - Angular modern style -->
+  <g id="letterM" transform="translate(50, 0)">
+    <!-- Left vertical -->
+    <path d="M 8 55 L 8 15" stroke="#C8860A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Left diagonal to peak -->
+    <path d="M 8 15 L 20 32" stroke="#C8860A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Right diagonal from peak -->
+    <path d="M 20 32 L 32 15" stroke="#C8860A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Right vertical -->
+    <path d="M 32 15 L 32 55" stroke="#C8860A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Decorative accent line -->
+    <line x1="10" y1="32" x2="30" y2="32" stroke="#F0C040" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  
+  <!-- Wordmark "AIMMATCH" below -->
+  <text x="100" y="65" font-family="Inter, Plus Jakarta Sans, system-ui, sans-serif" font-size="20" font-weight="700" fill="#C8860A" letter-spacing="2">AIMMATCH</text>
+  
+  <!-- Subtle decorative element -->
+  <g id="accent" opacity="0.3">
+    <circle cx="25" cy="10" r="2" fill="#F0C040"/>
+    <circle cx="75" cy="10" r="2" fill="#F0C040"/>
+  </g>
+</svg>
